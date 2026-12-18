@@ -1,3 +1,11 @@
+// TIDE LEDGER — a card duel of tides, debt and echoes (Node 22, standard library only).
+// The playable game lives in game/ as plain static files a desktop browser loads offline
+// (game/index.html plus the ES modules in game/src/: cards, engine, render, audio, main).
+// This program hands it in: it copies game/ and screenshots/ (title, table, win, loss)
+// beside this file to /output and writes /output/dossier.json, the summary the judge
+// reads, with the vendored make.fun library. Four duelists, three lanes, a tide forecast,
+// face-down intent, borrowed ink, resonance, echoes and a relic draft between duels.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
